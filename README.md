@@ -38,6 +38,14 @@ make predict YEAR=2018 AREA=200
 
 Defaults: `YEAR=2020`, `AREA=150`.
 
+## Explain
+
+Topic-based guides (with SVG diagrams in `explain/assets/`):
+
+- English: [`explain/en/README.md`](explain/en/README.md)
+- မြန်မာ: [`explain/mm/README.md`](explain/mm/README.md)
+- 中文: [`explain/cn/README.md`](explain/cn/README.md)
+
 ## Notebook
 
 Walkthrough with graphs (loss curve, predicted vs actual, price surface):

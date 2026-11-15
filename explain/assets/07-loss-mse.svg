@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="260" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Loss (MSE)</text>
+  <rect x="40" y="70" width="140" height="70" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="110" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">predicted</text>
+  <text x="110" y="122" text-anchor="middle" font-size="12" fill="#345">ŷ</text>
+  <rect x="40" y="160" width="140" height="70" rx="10" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="110" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">actual</text>
+  <text x="110" y="212" text-anchor="middle" font-size="12" fill="#345">y</text>
+  <path d="M180 105 L250 140" stroke="#0f2744"/><path d="M180 195 L250 140" stroke="#0f2744"/>
+  <rect x="250" y="105" width="200" height="70" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="350" y="135" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">MSE</text>
+  <text x="350" y="158" text-anchor="middle" font-size="12" fill="#345">mean((ŷ − y)²)</text>
+  <path d="M450 140 H520" stroke="#0f2744" stroke-width="2"/>
+  <rect x="520" y="105" width="160" height="70" rx="10" fill="#fce4ec" stroke="#0f2744"/>
+  <text x="600" y="135" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">one number</text>
+  <text x="600" y="158" text-anchor="middle" font-size="12" fill="#345">lower = better</text>
+</svg>

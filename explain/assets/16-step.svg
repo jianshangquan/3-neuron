@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="160" viewBox="0 0 780 160" font-family="Helvetica, Arial, sans-serif">
+  <rect width="780" height="160" fill="#fafafa"/>
+  <text x="390" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">One training step</text>
+  <rect x="20" y="55" width="110" height="55" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="75" y="88" text-anchor="middle" font-size="12" fill="#0f2744">batch</text>
+  <path d="M130 82 H155" stroke="#0f2744"/>
+  <rect x="155" y="55" width="110" height="55" rx="8" fill="#dcefe4" stroke="#0f2744"/><text x="210" y="88" text-anchor="middle" font-size="12" fill="#0f2744">forward</text>
+  <path d="M265 82 H290" stroke="#0f2744"/>
+  <rect x="290" y="55" width="110" height="55" rx="8" fill="#fde7c7" stroke="#0f2744"/><text x="345" y="88" text-anchor="middle" font-size="12" fill="#0f2744">loss</text>
+  <path d="M400 82 H425" stroke="#0f2744"/>
+  <rect x="425" y="55" width="120" height="55" rx="8" fill="#fce4ec" stroke="#0f2744"/><text x="485" y="88" text-anchor="middle" font-size="12" fill="#0f2744">backward</text>
+  <path d="M545 82 H570" stroke="#0f2744"/>
+  <rect x="570" y="55" width="180" height="55" rx="8" fill="#ede4f5" stroke="#0f2744"/><text x="660" y="88" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">opt.step() ← step</text>
+  <text x="390" y="145" text-anchor="middle" font-size="12" fill="#345">Step = one optimizer update</text>
+</svg>

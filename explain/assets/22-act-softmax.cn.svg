@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" font-family="Helvetica, Arial, 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <rect width="480" height="220" fill="#fafafa"/>
+  <rect x="8" y="8" width="464" height="204" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="240.0" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#0f2744">Softmax</text>
+  <rect x="95" y="81" width="70" height="79" rx="6" fill="#f9a825" stroke="#0f2744"/><text x="130" y="73" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">0.79</text><text x="130" y="178" text-anchor="middle" font-size="12" fill="#345">类 1</text><rect x="205" y="142" width="70" height="18" rx="6" fill="#f9a825" stroke="#0f2744"/><text x="240" y="134" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">0.18</text><text x="240" y="178" text-anchor="middle" font-size="12" fill="#345">类 2</text><rect x="315" y="156" width="70" height="4" rx="6" fill="#f9a825" stroke="#0f2744"/><text x="350" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">0.04</text><text x="350" y="178" text-anchor="middle" font-size="12" fill="#345">类 3</text>
+  <text x="240.0" y="204" text-anchor="middle" font-size="12" fill="#345">logits → 概率（和为 1）· 多分类</text>
+</svg>

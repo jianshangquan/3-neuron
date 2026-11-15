@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Helvetica, Arial, 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <rect width="960" height="420" fill="#fafafa"/>
+  <text x="480" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f2744">机器学习的类型</text>
+
+  <rect x="30" y="60" width="280" height="200" rx="14" fill="#fde7c7" stroke="#b45309" stroke-width="2.5"/>
+  <text x="170" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#0f2744">1. 监督学习 ★</text>
+  <text x="170" y="125" text-anchor="middle" font-size="12" fill="#345">从带标签的样本学习</text>
+  <text x="170" y="155" text-anchor="middle" font-size="13" fill="#0f2744">输入 X → 标签 y</text>
+  <text x="170" y="185" text-anchor="middle" font-size="12" fill="#345">回归 · 分类</text>
+  <text x="170" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">本项目（房价）</text>
+
+  <rect x="340" y="60" width="280" height="200" rx="14" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="480" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#0f2744">2. 无监督学习</text>
+  <text x="480" y="125" text-anchor="middle" font-size="12" fill="#345">无标签 — 找结构</text>
+  <text x="480" y="155" text-anchor="middle" font-size="13" fill="#0f2744">只有 X</text>
+  <text x="480" y="185" text-anchor="middle" font-size="12" fill="#345">聚类 · PCA · 自编码器</text>
+  <text x="480" y="220" text-anchor="middle" font-size="12" fill="#345">分组 / 压缩数据</text>
+
+  <rect x="650" y="60" width="280" height="200" rx="14" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="790" y="95" text-anchor="middle" font-size="16" font-weight="700" fill="#0f2744">3. 强化学习</text>
+  <text x="790" y="125" text-anchor="middle" font-size="12" fill="#345">靠奖励 / 试错学习</text>
+  <text x="790" y="155" text-anchor="middle" font-size="13" fill="#0f2744">智能体 → 动作 → 奖励</text>
+  <text x="790" y="185" text-anchor="middle" font-size="12" fill="#345">游戏 · 机器人 · RLHF</text>
+  <text x="790" y="220" text-anchor="middle" font-size="12" fill="#345">最大化长期奖励</text>
+
+  <rect x="30" y="290" width="440" height="100" rx="12" fill="#ede4f5" stroke="#0f2744"/>
+  <text x="250" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">监督学习子类</text>
+  <text x="250" y="355" text-anchor="middle" font-size="13" fill="#345">回归 → 连续值（价格） · 分类 → 类别</text>
+
+  <rect x="490" y="290" width="440" height="100" rx="12" fill="#fce4ec" stroke="#0f2744"/>
+  <text x="710" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">相关</text>
+  <text x="710" y="355" text-anchor="middle" font-size="13" fill="#345">自监督 · 半监督 · 迁移学习</text>
+</svg>

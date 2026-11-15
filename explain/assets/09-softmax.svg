@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="200" fill="#fafafa"/>
+  <text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Softmax (not a loss)</text>
+  <rect x="40" y="70" width="160" height="70" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="120" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">logits</text>
+  <text x="120" y="120" text-anchor="middle" font-size="11" fill="#345">2.1, 0.3, −1.0</text>
+  <path d="M200 105 H250" stroke="#0f2744" stroke-width="2"/>
+  <rect x="250" y="70" width="160" height="70" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="330" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Softmax</text>
+  <path d="M410 105 H460" stroke="#0f2744" stroke-width="2"/>
+  <rect x="460" y="70" width="240" height="70" rx="10" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="580" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">probabilities</text>
+  <text x="580" y="122" text-anchor="middle" font-size="11" fill="#345">0.72, 0.20, 0.08  (sum=1)</text>
+  <text x="380" y="180" text-anchor="middle" font-size="13" fill="#345">Usually paired with cross-entropy · not used in this house-price model</text>
+</svg>

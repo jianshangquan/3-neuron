@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" font-family="Helvetica, Arial, 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <rect width="480" height="220" fill="#fafafa"/>
+  <rect x="8" y="8" width="464" height="204" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="240.0" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#0f2744">Identity / none</text>
+  <line x1="50" y1="170" x2="440" y2="170" stroke="#999"/>
+  <line x1="50" y1="45" x2="50" y2="170" stroke="#999"/>
+  <text x="440" y="184" text-anchor="end" font-size="10" fill="#888">z</text>
+  <text x="56" y="57" font-size="10" fill="#888">y</text>
+  <line x1="245.0" y1="45" x2="245.0" y2="170" stroke="#ccc" stroke-dasharray="3 3"/><line x1="50" y1="107.5" x2="440" y2="107.5" stroke="#ccc" stroke-dasharray="3 3"/>
+  <path d="M50.0,161.4 L54.9,160.0 L59.9,158.7 L64.8,157.3 L69.7,155.9 L74.7,154.6 L79.6,153.2 L84.6,151.8 L89.5,150.5 L94.4,149.1 L99.4,147.7 L104.3,146.4 L109.2,145.0 L114.2,143.6 L119.1,142.3 L124.1,140.9 L129.0,139.6 L133.9,138.2 L138.9,136.8 L143.8,135.5 L148.7,134.1 L153.7,132.7 L158.6,131.4 L163.5,130.0 L168.5,128.6 L173.4,127.3 L178.4,125.9 L183.3,124.6 L188.2,123.2 L193.2,121.8 L198.1,120.5 L203.0,119.1 L208.0,117.7 L212.9,116.4 L217.8,115.0 L222.8,113.6 L227.7,112.3 L232.7,110.9 L237.6,109.5 L242.5,108.2 L247.5,106.8 L252.4,105.5 L257.3,104.1 L262.3,102.7 L267.2,101.4 L272.2,100.0 L277.1,98.6 L282.0,97.3 L287.0,95.9 L291.9,94.5 L296.8,93.2 L301.8,91.8 L306.7,90.4 L311.6,89.1 L316.6,87.7 L321.5,86.4 L326.5,85.0 L331.4,83.6 L336.3,82.3 L341.3,80.9 L346.2,79.5 L351.1,78.2 L356.1,76.8 L361.0,75.4 L365.9,74.1 L370.9,72.7 L375.8,71.4 L380.8,70.0 L385.7,68.6 L390.6,67.3 L395.6,65.9 L400.5,64.5 L405.4,63.2 L410.4,61.8 L415.3,60.4 L420.3,59.1 L425.2,57.7 L430.1,56.3 L435.1,55.0 L440.0,53.6" fill="none" stroke="#455a64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240.0" y="204" text-anchor="middle" font-size="12" fill="#345">y = z · regression output</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="240" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Batch = chunk for one step</text>
+  <rect x="40" y="60" width="640" height="120" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="60" y="90" font-size="13" font-weight="700" fill="#0f2744">full dataset</text>
+  <rect x="60" y="110" width="160" height="50" rx="8" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="140" y="140" text-anchor="middle" font-size="12" fill="#0f2744">batch 1</text>
+  <rect x="240" y="110" width="160" height="50" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="320" y="140" text-anchor="middle" font-size="12" fill="#0f2744">batch 2</text>
+  <rect x="420" y="110" width="160" height="50" rx="8" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="500" y="140" text-anchor="middle" font-size="12" fill="#0f2744">batch …</text>
+  <text x="360" y="215" text-anchor="middle" font-size="13" fill="#345">Here: full batch = entire train set in one go</text>
+</svg>

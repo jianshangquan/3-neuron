@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="260" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Parameters = weights + biases</text>
+  <rect x="80" y="70" width="220" height="120" rx="12" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="190" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">Weights (9)</text>
+  <text x="190" y="140" text-anchor="middle" font-size="12" fill="#345">6 + 3</text>
+  <text x="190" y="165" text-anchor="middle" font-size="12" fill="#345">multiply signals</text>
+  <text x="340" y="135" font-size="28" fill="#0f2744">+</text>
+  <rect x="380" y="70" width="220" height="120" rx="12" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="490" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">Biases (4)</text>
+  <text x="490" y="140" text-anchor="middle" font-size="12" fill="#345">3 + 1</text>
+  <text x="490" y="165" text-anchor="middle" font-size="12" fill="#345">add offsets</text>
+  <rect x="240" y="210" width="240" height="36" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="360" y="233" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">13 parameters total</text>
+</svg>

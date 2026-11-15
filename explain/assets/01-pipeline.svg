@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="220" viewBox="0 0 980 220" font-family="Helvetica, Arial, sans-serif">
+  <rect width="980" height="220" fill="#fafafa"/>
+  <text x="490" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Full pipeline</text>
+  <rect x="20" y="60" width="130" height="90" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="85" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">1. Data</text>
+  <text x="85" y="118" text-anchor="middle" font-size="11" fill="#345">CSV split</text>
+  <path d="M150 105 H175" stroke="#0f2744" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="175" y="60" width="130" height="90" rx="10" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="240" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">2. Normalize</text>
+  <text x="240" y="118" text-anchor="middle" font-size="11" fill="#345">mean / std</text>
+  <path d="M305 105 H330" stroke="#0f2744" stroke-width="2"/>
+  <rect x="330" y="60" width="130" height="90" rx="10" fill="#ede4f5" stroke="#0f2744"/>
+  <text x="395" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">3. Model</text>
+  <text x="395" y="118" text-anchor="middle" font-size="11" fill="#345">2→3→1</text>
+  <path d="M460 105 H485" stroke="#0f2744" stroke-width="2"/>
+  <rect x="485" y="60" width="140" height="90" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="555" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">4. Train step</text>
+  <text x="555" y="112" text-anchor="middle" font-size="11" fill="#345">MSE→grad→Adam</text>
+  <path d="M625 105 H650" stroke="#0f2744" stroke-width="2"/>
+  <rect x="650" y="60" width="130" height="90" rx="10" fill="#fce4ec" stroke="#0f2744"/>
+  <text x="715" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">5. Save</text>
+  <text x="715" y="118" text-anchor="middle" font-size="11" fill="#345">model.pt</text>
+  <path d="M780 105 H805" stroke="#0f2744" stroke-width="2"/>
+  <rect x="805" y="60" width="150" height="90" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="880" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">6. Predict</text>
+  <text x="880" y="118" text-anchor="middle" font-size="11" fill="#345">year, area → $</text>
+  <text x="490" y="195" text-anchor="middle" font-size="13" fill="#345">CSV → normalize → ThreeNeuron → train → checkpoint → price</text>
+</svg>
