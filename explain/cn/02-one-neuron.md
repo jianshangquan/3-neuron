@@ -4,7 +4,7 @@
 
 ---
 
-![一个神经元](../assets/02-one-neuron.svg)
+![一个神经元](assets/02-one-neuron.svg)
 
 
 输入为 \(x_1, x_2\)（此处为 year、area）时，一个神经元做：

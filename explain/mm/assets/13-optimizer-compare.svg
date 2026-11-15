@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="240" fill="#fafafa"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Gradient → Backprop → Optimizer (Adam)</text>
+  <rect x="50" y="70" width="180" height="100" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="140" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Backprop</text>
+  <text x="140" y="135" text-anchor="middle" font-size="12" fill="#345">fills .grad</text>
+  <path d="M230 120 H280" stroke="#0f2744" stroke-width="2"/>
+  <rect x="280" y="70" width="200" height="100" rx="10" fill="#ede4f5" stroke="#0f2744"/>
+  <text x="380" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Optimizer</text>
+  <text x="380" y="128" text-anchor="middle" font-size="12" fill="#345">family of updaters</text>
+  <text x="380" y="150" text-anchor="middle" font-size="11" fill="#345">SGD, Adam, …</text>
+  <path d="M480 120 H530" stroke="#0f2744" stroke-width="2"/>
+  <rect x="530" y="70" width="180" height="100" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="620" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Adam</text>
+  <text x="620" y="135" text-anchor="middle" font-size="12" fill="#345">our choice</text>
+  <text x="380" y="210" text-anchor="middle" font-size="13" fill="#345">Adam is one optimizer · not the same as backprop</text>
+</svg>

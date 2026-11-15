@@ -4,7 +4,7 @@
 
 ---
 
-![Epoch](../assets/14-epoch.svg)
+![Epoch](assets/14-epoch.svg)
 
 
 **Epoch** 是对训练数据的**一整轮完整遍历**。

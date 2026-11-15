@@ -4,7 +4,7 @@
 
 ---
 
-![Weight](../assets/03-weight.svg)
+![Weight](assets/03-weight.svg)
 
 
 **Weight** ဆိုသည်မှာ input (သို့မဟုတ် အရင် neuron ထွက်ရှိချက်) နှင့် **မြှောက်** သည့် ဂဏန်း ဖြစ်သည်။  

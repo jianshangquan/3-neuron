@@ -4,7 +4,7 @@
 
 ---
 
-![One neuron](../assets/02-one-neuron.svg)
+![One neuron](assets/02-one-neuron.svg)
 
 
 A single neuron with inputs \(x_1, x_2\) (here: year, area) does:

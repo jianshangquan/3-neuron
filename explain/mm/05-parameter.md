@@ -4,7 +4,7 @@
 
 ---
 
-![Parameter](../assets/05-parameter.svg)
+![Parameter](assets/05-parameter.svg)
 
 
 **Parameter** ဆိုသည်မှာ မော်ဒယ်ထဲတွင် သင်ကြားခြင်းက **သင်ယူ** သော ဂဏန်း — အဓိကအားဖြင့် **weight** နှင့် **bias** များ။

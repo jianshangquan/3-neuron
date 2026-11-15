@@ -4,7 +4,7 @@
 
 ---
 
-![Batch](../assets/15-batch.svg)
+![Batch](assets/15-batch.svg)
 
 
 **Batch** 是一起用于一次 forward → loss → backward → update 的**一小批训练样本**。

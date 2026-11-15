@@ -33,4 +33,6 @@
 - [Step ဆိုတာ ဘာလဲ?](17-step.md)
 - [သင်ကြားခြင်း (neuron “သင်ယူ” ပုံ)](18-training.md)
 - [စိတ်ထဲ ပုံဖော်ရန်](19-mental-picture.md)
+- [Fine-tuning ဆိုတာ ဘာလဲ?](20-finetune.md)
+- [Quantization ဆိုတာ ဘာလဲ?](21-quantization.md)
 

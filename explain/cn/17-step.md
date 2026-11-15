@@ -4,7 +4,7 @@
 
 ---
 
-![Step](../assets/16-step.svg)
+![Step](assets/16-step.svg)
 
 
 **Step**（也称 **iteration**）是**一次优化器更新**——Adam 改一次权重。

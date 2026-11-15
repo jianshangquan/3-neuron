@@ -4,7 +4,7 @@
 
 ---
 
-![Step](../assets/16-step.svg)
+![Step](assets/16-step.svg)
 
 
 A **step** (also called an **iteration**) is **one optimizer update** — one time Adam changes the weights.

@@ -4,7 +4,7 @@
 
 ---
 
-![Softmax](../assets/09-softmax.svg)
+![Softmax](assets/09-softmax.svg)
 
 
 **Softmax** က ရမှတ် အကြမ်း (**logits**) များကို **probability ဖြန့်ဝေမှု** အဖြစ် ပြောင်းသည် (တစ်ခုချင်း ≥ 0၊ ပေါင်းလဒ် = 1)။

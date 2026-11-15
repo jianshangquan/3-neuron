@@ -10,4 +10,4 @@ Educational notes for this project’s tiny neural net (2 inputs → 3 hidden ne
 | 中文 | [cn/README.md](cn/README.md) |
 | မြန်မာ | [mm/README.md](mm/README.md) |
 
-Diagrams live in [`assets/`](assets/).
+Diagrams live in each language folder under `assets/` (`en/assets/`, `cn/assets/`, `mm/assets/`).

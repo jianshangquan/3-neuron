@@ -4,7 +4,7 @@
 
 ---
 
-![梯度](../assets/10-gradient.svg)
+![梯度](assets/10-gradient.svg)
 
 
 **梯度**是 loss 相对某个参数的**斜率**——你稍微推动该权重/偏置时，loss 变化有多快。

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="220" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Epoch = one full pass</text>
+  <rect x="60" y="70" width="80" height="50" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="100" y="100" text-anchor="middle" font-size="11" fill="#0f2744">ex1</text>
+  <rect x="150" y="70" width="80" height="50" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="190" y="100" text-anchor="middle" font-size="11" fill="#0f2744">ex2</text>
+  <rect x="240" y="70" width="80" height="50" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="280" y="100" text-anchor="middle" font-size="11" fill="#0f2744">…</text>
+  <rect x="330" y="70" width="80" height="50" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="370" y="100" text-anchor="middle" font-size="11" fill="#0f2744">exN</text>
+  <path d="M420 95 H480" stroke="#0f2744" stroke-width="2"/>
+  <rect x="480" y="60" width="180" height="70" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="570" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">1 epoch done</text>
+  <text x="570" y="112" text-anchor="middle" font-size="11" fill="#345">then repeat</text>
+  <text x="360" y="180" text-anchor="middle" font-size="13" fill="#345">This project: 400 epochs · full batch ⇒ 400 steps</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 0 700 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="300" fill="#fafafa"/>
+  <text x="350" y="28" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Mental picture</text>
+  <text x="70" y="90" font-size="12" fill="#0f2744">year</text>
+  <text x="70" y="150" font-size="12" fill="#0f2744">area</text>
+  <circle cx="200" cy="70" r="20" fill="#fde7c7" stroke="#0f2744"/><text x="200" y="74" text-anchor="middle" font-size="10" fill="#0f2744">n1</text>
+  <circle cx="200" cy="150" r="20" fill="#fde7c7" stroke="#0f2744"/><text x="200" y="154" text-anchor="middle" font-size="10" fill="#0f2744">n2</text>
+  <circle cx="200" cy="230" r="20" fill="#fde7c7" stroke="#0f2744"/><text x="200" y="234" text-anchor="middle" font-size="10" fill="#0f2744">n3</text>
+  <circle cx="400" cy="150" r="28" fill="#ede4f5" stroke="#0f2744"/><text x="400" y="154" text-anchor="middle" font-size="11" fill="#0f2744">out</text>
+  <text x="500" y="154" font-size="14" font-weight="700" fill="#0f2744">price</text>
+  <path d="M100 85 L180 70" stroke="#0f2744" opacity="0.6"/><path d="M100 85 L180 150" stroke="#0f2744" opacity="0.6"/><path d="M100 85 L180 230" stroke="#0f2744" opacity="0.6"/>
+  <path d="M100 145 L180 70" stroke="#0f2744" opacity="0.6"/><path d="M100 145 L180 150" stroke="#0f2744" opacity="0.6"/><path d="M100 145 L180 230" stroke="#0f2744" opacity="0.6"/>
+  <path d="M220 70 L372 140" stroke="#0f2744"/><path d="M220 150 L372 150" stroke="#0f2744"/><path d="M220 230 L372 160" stroke="#0f2744"/>
+  <path d="M428 150 H490" stroke="#0f2744" stroke-width="2"/>
+  <text x="350" y="285" text-anchor="middle" font-size="12" fill="#345">each box: weighted sum + bias + ReLU</text>
+</svg>

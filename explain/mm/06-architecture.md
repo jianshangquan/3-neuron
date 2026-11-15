@@ -4,7 +4,7 @@
 
 ---
 
-![ThreeNeuron architecture](../assets/06-three-neuron.svg)
+![ThreeNeuron architecture](assets/06-three-neuron.svg)
 
 
 `src/model.py` ထဲရှိ `ThreeNeuron`:

@@ -4,7 +4,7 @@
 
 ---
 
-![One neuron](../assets/02-one-neuron.svg)
+![One neuron](assets/02-one-neuron.svg)
 
 
 Input \(x_1, x_2\) (ဤနေရာတွင် year, area) ရှိသော neuron တစ်ခု လုပ်ပုံ:

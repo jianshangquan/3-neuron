@@ -4,7 +4,7 @@
 
 ---
 
-![Activation functions](../assets/08-activation.svg)
+![Activation functions](assets/08-activation.svg)
 
 
 An **activation function** is a (usually **non-linear**) function applied to a neuron’s weighted sum:
@@ -28,61 +28,61 @@ Each curve plots output \(y = f(z)\) vs input \(z\). Softmax is multi-class, sho
 
 #### ReLU ★ (hidden layers here)
 
-![ReLU](../assets/22-act-relu.svg)
+![ReLU](assets/22-act-relu.svg)
 
 `max(0, z)` · default for **hidden layers**.
 
 #### Leaky ReLU
 
-![Leaky ReLU](../assets/22-act-leaky-relu.svg)
+![Leaky ReLU](assets/22-act-leaky-relu.svg)
 
 Small slope for `z < 0` · helps “dead” ReLUs.
 
 #### GELU
 
-![GELU](../assets/22-act-gelu.svg)
+![GELU](assets/22-act-gelu.svg)
 
 Smooth ReLU-like · Transformers / modern NLP.
 
 #### SiLU / Swish
 
-![SiLU](../assets/22-act-silu.svg)
+![SiLU](assets/22-act-silu.svg)
 
 `z · sigmoid(z)` · some modern nets.
 
 #### Tanh
 
-![Tanh](../assets/22-act-tanh.svg)
+![Tanh](assets/22-act-tanh.svg)
 
 Squash to (−1, 1) · older MLPs, some RNNs.
 
 #### Sigmoid
 
-![Sigmoid](../assets/22-act-sigmoid.svg)
+![Sigmoid](assets/22-act-sigmoid.svg)
 
 Squash to (0, 1) · binary out / gates.
 
 #### Softmax
 
-![Softmax](../assets/22-act-softmax.svg)
+![Softmax](assets/22-act-softmax.svg)
 
 Vector → probs (sum 1) · multi-class / attention / LM head.
 
 #### Softplus
 
-![Softplus](../assets/22-act-softplus.svg)
+![Softplus](assets/22-act-softplus.svg)
 
 Smooth soft ReLU · occasional special cases.
 
 #### Identity / none (output here)
 
-![Identity](../assets/22-act-identity.svg)
+![Identity](assets/22-act-identity.svg)
 
 `y = z` · regression output (price).
 
 All together:
 
-![Activation functions overview](../assets/22-activation-graphs.svg)
+![Activation functions overview](assets/22-activation-graphs.svg)
 
 Rule of thumb:
 

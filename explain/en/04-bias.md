@@ -4,7 +4,7 @@
 
 ---
 
-![Bias](../assets/04-bias.svg)
+![Bias](assets/04-bias.svg)
 
 
 A **bias** is a number **added** after the weighted inputs.  

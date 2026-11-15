@@ -1,10 +1,10 @@
 # 心智图像
 
-[目录](README.md) · [上一篇](18-training.md) · [English](../en/19-mental-picture.md) · [မြန်မာမူ](../mm/19-mental-picture.md)
+[目录](README.md) · [上一篇](18-training.md) · [下一篇](20-finetune.md) · [English](../en/19-mental-picture.md) · [မြန်မာမူ](../mm/19-mental-picture.md)
 
 ---
 
-![心智图像](../assets/18-mental-picture.svg)
+![心智图像](assets/18-mental-picture.svg)
 
 
 ```text
@@ -25,4 +25,4 @@
 
 ---
 
-[目录](README.md) · [上一篇](18-training.md) · [English](../en/19-mental-picture.md) · [မြန်မာမူ](../mm/19-mental-picture.md)
+[目录](README.md) · [上一篇](18-training.md) · [下一篇](20-finetune.md) · [English](../en/19-mental-picture.md) · [မြန်မာမူ](../mm/19-mental-picture.md)

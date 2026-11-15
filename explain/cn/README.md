@@ -32,4 +32,6 @@
 - [什么是 step？](17-step.md)
 - [训练（神经元如何“学习”）](18-training.md)
 - [心智图像](19-mental-picture.md)
+- [什么是微调（fine-tuning）？](20-finetune.md)
+- [什么是量化（quantization）？](21-quantization.md)
 

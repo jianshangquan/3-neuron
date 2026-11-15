@@ -4,7 +4,7 @@
 
 ---
 
-![Full pipeline](../assets/01-pipeline.svg)
+![Full pipeline](assets/01-pipeline.svg)
 
 
 CSV → သင်ပြီးသော checkpoint → ဈေး ခန့်မှန်း အထိ အဆင့်ဆင့် စီးဆင်းပုံ။

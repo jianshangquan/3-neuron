@@ -4,7 +4,7 @@
 
 ---
 
-![ThreeNeuron 结构](../assets/06-three-neuron.svg)
+![ThreeNeuron 结构](assets/06-three-neuron.svg)
 
 
 `src/model.py` 中的 `ThreeNeuron`：

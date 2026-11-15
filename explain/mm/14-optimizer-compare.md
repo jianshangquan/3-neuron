@@ -4,7 +4,7 @@
 
 ---
 
-![Adam vs optimizer vs backprop](../assets/13-optimizer-compare.svg)
+![Adam vs optimizer vs backprop](assets/13-optimizer-compare.svg)
 
 
 ဤ စကားလုံးများ ဆက်စပ်သော်လည်း **အတူတူ မဟုတ်**:
@@ -46,73 +46,73 @@
 
 ### Optimizer စာရင်းနှင့် ဘယ်အခါ သုံးမလဲ
 
-![Optimizer စာရင်း](../assets/19-optimizers-list.mm.svg)
+![Optimizer စာရင်း](assets/19-optimizers-list.svg)
 
 အောက်က ဂရပ်များသည် **နမူနာ** loss–step မျဉ်းများ (တကယ့် train log မဟုတ်) — ဆင်းပုံ ဘယ်လို ကွာသလဲ ပြရန်။
 
 #### SGD
 
-![SGD](../assets/21-opt-sgd.svg)
+![SGD](assets/21-opt-sgd.svg)
 
 `w ← w − lr × grad` · baseline / fine-tune · `lr` ဂရုစိုက်ရ၊ ဆူညံနိုင်။
 
 #### SGD + momentum
 
-![SGD + momentum](../assets/21-opt-sgd-momentum.svg)
+![SGD + momentum](assets/21-opt-sgd-momentum.svg)
 
 မကြာမီက gradient မှတ် · CNN · `lr` schedule လိုနေဆဲ။
 
 #### Adam ★ (ဤ project)
 
-![Adam](../assets/21-opt-adam.svg)
+![Adam](assets/21-opt-adam.svg)
 
 Adaptive lr + moment ၁/၂ · **DL ပုံမှန်** · ဤနေရာ သုံးသည်။
 
 #### AdamW
 
-![AdamW](../assets/21-opt-adamw.svg)
+![AdamW](assets/21-opt-adamw.svg)
 
 Adam + weight decay · Transformer / LLM · decay သုံးလျှင် ပိုနှစ်သက်။
 
 #### RMSprop
 
-![RMSprop](../assets/21-opt-rmsprop.svg)
+![RMSprop](assets/21-opt-rmsprop.svg)
 
 grad² ပျမ်းမျှဖြင့် ညှိ · RNN / RL · Adam လောက် မပေါများ။
 
 #### AdaGrad
 
-![AdaGrad](../assets/21-opt-adagrad.svg)
+![AdaGrad](assets/21-opt-adagrad.svg)
 
 အရင် grad² စု · sparse feature · lr သေးသွားနိုင်။
 
 #### AdaDelta
 
-![AdaDelta](../assets/21-opt-adadelta.svg)
+![AdaDelta](assets/21-opt-adadelta.svg)
 
 AdaGrad ပုံစံ၊ `lr` နည်းနည်း ချိန် · ယနေ့ ရှား။
 
 #### Nadam
 
-![Nadam](../assets/21-opt-nadam.svg)
+![Nadam](assets/21-opt-nadam.svg)
 
 Adam + Nesterov · Adam ရပ်တန့်လျှင် · အရင် AdamW စမ်း။
 
 #### LBFGS
 
-![LBFGS](../assets/21-opt-lbfgs.svg)
+![LBFGS](assets/21-opt-lbfgs.svg)
 
 Second-order · မော်ဒယ်သေး / full-batch · memory များ။
 
 #### Lion
 
-![Lion](../assets/21-opt-lion.svg)
+![Lion](assets/21-opt-lion.svg)
 
 Sign-based · မော်ဒယ်ကြီး စမ်းသပ် · ပိုသစ်။
 
 အားလုံး ဘေးချင်း:
 
-![Optimizer trajectories](../assets/21-optimizer-graphs.svg)
+![Optimizer trajectories](assets/21-optimizer-graphs.svg)
 
 ဤ repo အရွယ်အတွက် စည်းကမ်း အတို:
 

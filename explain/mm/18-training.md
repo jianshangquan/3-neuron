@@ -4,7 +4,7 @@
 
 ---
 
-![Training loop](../assets/17-train-loop.svg)
+![Training loop](assets/17-train-loop.svg)
 
 
 1. year + area မှ price ခန့်မှန်း (**forward**)  

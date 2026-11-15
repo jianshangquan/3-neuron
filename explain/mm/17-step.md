@@ -4,7 +4,7 @@
 
 ---
 
-![Step](../assets/16-step.svg)
+![Step](assets/16-step.svg)
 
 
 **Step** (သို့ **iteration**) ဆိုသည်မှာ **optimizer update တစ်ကြိမ်** — Adam က weight များကို တစ်ခါ ပြင်ခြင်း ဖြစ်သည်။

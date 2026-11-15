@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="480" fill="#fafafa"/>
+  <text x="480" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f2744">Fine-tuning</text>
+  <rect x="40" y="55" width="200" height="70" rx="12" fill="#d9e8f5" stroke="#0f2744" stroke-width="1.5"/>
+  <text x="140" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">1. Pretrain</text>
+  <text x="140" y="108" text-anchor="middle" font-size="12" fill="#345">big data / general skills</text>
+  <path d="M250 90 H310" stroke="#0f2744" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#0f2744"/></marker></defs>
+  <rect x="320" y="55" width="200" height="70" rx="12" fill="#fde7c7" stroke="#b45309" stroke-width="2.5"/>
+  <text x="420" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">2. Fine-tune</text>
+  <text x="420" y="108" text-anchor="middle" font-size="12" fill="#345">your task / smaller data</text>
+  <path d="M530 90 H590" stroke="#0f2744" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="600" y="55" width="200" height="70" rx="12" fill="#dcefe4" stroke="#0f2744" stroke-width="1.5"/>
+  <text x="700" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">3. Deploy</text>
+  <text x="700" y="108" text-anchor="middle" font-size="12" fill="#345">use on new inputs</text>
+  <text x="480" y="165" text-anchor="middle" font-size="15" font-weight="700" fill="#0f2744">Common methods</text>
+  <rect x="30" y="185" width="220" height="80" rx="10" fill="#ede4f5" stroke="#0f2744"/>
+  <text x="140" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">Full fine-tune</text>
+  <text x="140" y="242" text-anchor="middle" font-size="11" fill="#345">update all weights</text>
+  <rect x="270" y="185" width="220" height="80" rx="10" fill="#ede4f5" stroke="#0f2744"/>
+  <text x="380" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">Freeze + head</text>
+  <text x="380" y="242" text-anchor="middle" font-size="11" fill="#345">train last layers only</text>
+  <rect x="510" y="185" width="220" height="80" rx="10" fill="#fce4ec" stroke="#0f2744"/>
+  <text x="620" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">LoRA / adapters</text>
+  <text x="620" y="242" text-anchor="middle" font-size="11" fill="#345">train tiny add-ons</text>
+  <rect x="750" y="185" width="180" height="80" rx="10" fill="#fce4ec" stroke="#0f2744"/>
+  <text x="840" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">QLoRA</text>
+  <text x="840" y="242" text-anchor="middle" font-size="11" fill="#345">LoRA + 4-bit base</text>
+  <rect x="30" y="285" width="220" height="80" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="140" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">Prompt / prefix</text>
+  <text x="140" y="342" text-anchor="middle" font-size="11" fill="#345">tune soft prompts</text>
+  <rect x="270" y="285" width="220" height="80" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="380" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">Instruction FT</text>
+  <text x="380" y="342" text-anchor="middle" font-size="11" fill="#345">follow task demos</text>
+  <rect x="510" y="285" width="220" height="80" rx="10" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="620" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">RLHF / DPO</text>
+  <text x="620" y="342" text-anchor="middle" font-size="11" fill="#345">align with preferences</text>
+  <rect x="750" y="285" width="180" height="80" rx="10" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+  <text x="840" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">This repo</text>
+  <text x="840" y="342" text-anchor="middle" font-size="11" fill="#345">train from scratch</text>
+  <text x="480" y="410" text-anchor="middle" font-size="13" fill="#345">Fine-tune = start from pretrained weights, adapt to a new task / domain</text>
+  <text x="480" y="435" text-anchor="middle" font-size="12" fill="#345">ThreeNeuron has no pretrained checkpoint - learns house prices from random init</text>
+  <text x="480" y="460" text-anchor="middle" font-size="12" fill="#666">PEFT = Parameter-Efficient Fine-Tuning (LoRA, adapters, prompt tuning, ...)</text>
+</svg>

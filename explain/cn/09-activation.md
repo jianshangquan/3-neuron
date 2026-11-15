@@ -4,7 +4,7 @@
 
 ---
 
-![激活函数](../assets/08-activation.svg)
+![激活函数](assets/08-activation.svg)
 
 
 **激活函数**是作用在神经元加权和上的（通常**非线性**）函数：
@@ -28,61 +28,61 @@ y = activation(z)
 
 #### ReLU ★（本项目隐藏层）
 
-![ReLU](../assets/22-act-relu.cn.svg)
+![ReLU](assets/22-act-relu.svg)
 
 `max(0, z)` · **隐藏层**默认选择。
 
 #### Leaky ReLU
 
-![Leaky ReLU](../assets/22-act-leaky-relu.cn.svg)
+![Leaky ReLU](assets/22-act-leaky-relu.svg)
 
 `z < 0` 时保留小斜率 · 缓解 ReLU“死神经元”。
 
 #### GELU
 
-![GELU](../assets/22-act-gelu.cn.svg)
+![GELU](assets/22-act-gelu.svg)
 
 平滑 ReLU 风格 · Transformer / 现代 NLP。
 
 #### SiLU / Swish
 
-![SiLU](../assets/22-act-silu.cn.svg)
+![SiLU](assets/22-act-silu.svg)
 
 `z · sigmoid(z)` · 一些现代网络。
 
 #### Tanh
 
-![Tanh](../assets/22-act-tanh.cn.svg)
+![Tanh](assets/22-act-tanh.svg)
 
 压到 (−1, 1) · 较老 MLP、部分 RNN。
 
 #### Sigmoid
 
-![Sigmoid](../assets/22-act-sigmoid.cn.svg)
+![Sigmoid](assets/22-act-sigmoid.svg)
 
 压到 (0, 1) · 二分类输出 / 门控。
 
 #### Softmax
 
-![Softmax](../assets/22-act-softmax.cn.svg)
+![Softmax](assets/22-act-softmax.svg)
 
 向量 → 概率（和为 1）· 多分类 / 注意力 / LM 头。
 
 #### Softplus
 
-![Softplus](../assets/22-act-softplus.cn.svg)
+![Softplus](assets/22-act-softplus.svg)
 
 平滑 soft ReLU · 少数特殊情况。
 
 #### Identity / 无（本项目输出层）
 
-![Identity](../assets/22-act-identity.cn.svg)
+![Identity](assets/22-act-identity.svg)
 
 `y = z` · 回归输出（价格）。
 
 全部对比：
 
-![激活函数总览](../assets/22-activation-graphs.cn.svg)
+![激活函数总览](assets/22-activation-graphs.svg)
 
 经验法则：
 

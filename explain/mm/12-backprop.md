@@ -4,7 +4,7 @@
 
 ---
 
-![Backpropagation](../assets/11-backprop.svg)
+![Backpropagation](assets/11-backprop.svg)
 
 
 **Backpropagation** (“backprop”) က ဤမေးခွန်းကို ဖြေသည်:

@@ -4,7 +4,7 @@
 
 ---
 
-![Gradient](../assets/10-gradient.svg)
+![Gradient](assets/10-gradient.svg)
 
 
 A **gradient** is the **slope** of the loss with respect to a parameter — how fast the loss changes if you nudge that weight or bias.

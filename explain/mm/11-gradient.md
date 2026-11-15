@@ -4,7 +4,7 @@
 
 ---
 
-![Gradient](../assets/10-gradient.svg)
+![Gradient](assets/10-gradient.svg)
 
 
 **Gradient** ဆိုသည်မှာ parameter တစ်ခုအပေါ် loss ၏ **စောင်း** — ထို weight/bias ကို နည်းနည်း ရွှေ့ရင် loss ဘယ်လောက် မြန်မြန် ပြောင်းသလဲ။

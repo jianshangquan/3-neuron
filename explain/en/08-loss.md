@@ -4,7 +4,7 @@
 
 ---
 
-![Loss MSE](../assets/07-loss-mse.svg)
+![Loss MSE](assets/07-loss-mse.svg)
 
 
 A **loss function** scores how wrong the model is.  

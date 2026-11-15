@@ -4,7 +4,7 @@
 
 ---
 
-![Training loop](../assets/17-train-loop.svg)
+![Training loop](assets/17-train-loop.svg)
 
 
 1. Predict price from year + area (**forward**)  

@@ -4,7 +4,7 @@
 
 ---
 
-![Softmax](../assets/09-softmax.svg)
+![Softmax](assets/09-softmax.svg)
 
 
 **Softmax** 把原始分数（**logits**）变成**概率分布**（每个 ≥ 0，总和为 1）。

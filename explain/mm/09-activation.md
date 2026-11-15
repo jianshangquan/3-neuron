@@ -4,7 +4,7 @@
 
 ---
 
-![Activation functions](../assets/08-activation.svg)
+![Activation functions](assets/08-activation.svg)
 
 
 **Activation function** ဆိုသည်မှာ neuron ၏ အလေးချိန်ပေး ပေါင်းလဒ်ပေါ် သုံးသော (မကြာခဏ **မဖြောင့်သော**) ဖော်မြူလာ ဖြစ်သည်:
@@ -28,61 +28,61 @@ Activation ရှိမှ မော်ဒယ်က **ကွေး** သော �
 
 #### ReLU ★ (ဤနေရာ hidden)
 
-![ReLU](../assets/22-act-relu.svg)
+![ReLU](assets/22-act-relu.svg)
 
 `max(0, z)` · **hidden layer** ပုံမှန်။
 
 #### Leaky ReLU
 
-![Leaky ReLU](../assets/22-act-leaky-relu.svg)
+![Leaky ReLU](assets/22-act-leaky-relu.svg)
 
 `z < 0` တွင် စောင်းသေး · “သေ neuron” လျှော့။
 
 #### GELU
 
-![GELU](../assets/22-act-gelu.svg)
+![GELU](assets/22-act-gelu.svg)
 
 ReLU ပုံစံ ချော · Transformer / NLP။
 
 #### SiLU / Swish
 
-![SiLU](../assets/22-act-silu.svg)
+![SiLU](assets/22-act-silu.svg)
 
 `z · sigmoid(z)` · ခေတ်သစ် net အချို့။
 
 #### Tanh
 
-![Tanh](../assets/22-act-tanh.svg)
+![Tanh](assets/22-act-tanh.svg)
 
 (−1, 1) သို့ ညှစ် · MLP အဟောင်း၊ RNN။
 
 #### Sigmoid
 
-![Sigmoid](../assets/22-act-sigmoid.svg)
+![Sigmoid](assets/22-act-sigmoid.svg)
 
 (0, 1) သို့ ညှစ် · binary / gate။
 
 #### Softmax
 
-![Softmax](../assets/22-act-softmax.svg)
+![Softmax](assets/22-act-softmax.svg)
 
 Vector → probs (ပေါင်း 1) · multi-class / attention / LM။
 
 #### Softplus
 
-![Softplus](../assets/22-act-softplus.svg)
+![Softplus](assets/22-act-softplus.svg)
 
 Soft ReLU ချော · အထူးကိစ္စ။
 
 #### Identity / မသုံး (ဤနေရာ output)
 
-![Identity](../assets/22-act-identity.svg)
+![Identity](assets/22-act-identity.svg)
 
 `y = z` · regression output (price)။
 
 အားလုံး:
 
-![Activation overview](../assets/22-activation-graphs.svg)
+![Activation overview](assets/22-activation-graphs.svg)
 
 မှတ်ရန် အတို:
 

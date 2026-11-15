@@ -4,7 +4,7 @@
 
 ---
 
-![训练循环](../assets/17-train-loop.svg)
+![训练循环](assets/17-train-loop.svg)
 
 
 1. 用 year + area 预测价格（**forward**）  

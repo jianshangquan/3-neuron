@@ -4,7 +4,7 @@
 
 ---
 
-![损失函数 MSE](../assets/07-loss-mse.svg)
+![损失函数 MSE](assets/07-loss-mse.svg)
 
 
 **损失函数**衡量模型错得有多厉害。  

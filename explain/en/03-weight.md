@@ -4,7 +4,7 @@
 
 ---
 
-![Weight](../assets/03-weight.svg)
+![Weight](assets/03-weight.svg)
 
 
 A **weight** is a number the model multiplies by an input (or by a previous neuron’s output).  

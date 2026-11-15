@@ -4,7 +4,7 @@
 
 ---
 
-![Adam](../assets/12-adam.svg)
+![Adam](assets/12-adam.svg)
 
 
 **Adam** (Adaptive Moment Estimation) is the **optimizer** — the algorithm that actually **changes** weights and biases after backprop.

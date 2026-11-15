@@ -4,7 +4,7 @@
 
 ---
 
-![Adam](../assets/12-adam.svg)
+![Adam](assets/12-adam.svg)
 
 
 **Adam**（Adaptive Moment Estimation）是**优化器**——在反向传播之后真正**改动**权重和偏置的算法。

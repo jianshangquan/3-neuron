@@ -4,7 +4,7 @@
 
 ---
 
-![Batch](../assets/15-batch.svg)
+![Batch](assets/15-batch.svg)
 
 
 A **batch** is a **small group of training examples** used together for one forward → loss → backward → update step.

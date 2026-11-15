@@ -4,7 +4,7 @@
 
 ---
 
-![Adam](../assets/12-adam.svg)
+![Adam](assets/12-adam.svg)
 
 
 **Adam** (Adaptive Moment Estimation) သည် **optimizer** — backprop ပြီးနောက် weight နှင့် bias များကို **တကယ် ပြင်** သည့် algorithm ဖြစ်သည်။

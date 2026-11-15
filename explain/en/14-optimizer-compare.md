@@ -4,7 +4,7 @@
 
 ---
 
-![Adam vs optimizer vs backprop](../assets/13-optimizer-compare.svg)
+![Adam vs optimizer vs backprop](assets/13-optimizer-compare.svg)
 
 
 These three words are related but **not the same**:
@@ -46,73 +46,73 @@ One-liner: **backprop = direction**, **optimizer = updater**, **Adam = our updat
 
 ### List of optimizers and when to use
 
-![Optimizers list](../assets/19-optimizers-list.svg)
+![Optimizers list](assets/19-optimizers-list.svg)
 
 Each graph below is a **schematic** loss–step curve (not a real training log) to show how the descent *tends* to look.
 
 #### SGD
 
-![SGD](../assets/21-opt-sgd.svg)
+![SGD](assets/21-opt-sgd.svg)
 
 `w ← w − lr × grad` · baselines / fine-tune · careful `lr`; can be noisy.
 
 #### SGD + momentum
 
-![SGD + momentum](../assets/21-opt-sgd-momentum.svg)
+![SGD + momentum](assets/21-opt-sgd-momentum.svg)
 
 Remembers recent gradients · CNNs · still needs `lr` schedule care.
 
 #### Adam ★ (this project)
 
-![Adam](../assets/21-opt-adam.svg)
+![Adam](assets/21-opt-adam.svg)
 
 Adaptive lr + 1st/2nd moments · **default for most deep learning** · used here.
 
 #### AdamW
 
-![AdamW](../assets/21-opt-adamw.svg)
+![AdamW](assets/21-opt-adamw.svg)
 
 Adam + decoupled weight decay · Transformers / LLMs · prefer when using weight decay.
 
 #### RMSprop
 
-![RMSprop](../assets/21-opt-rmsprop.svg)
+![RMSprop](assets/21-opt-rmsprop.svg)
 
 Adapts from grad² average · RNNs / some RL · less common than Adam now.
 
 #### AdaGrad
 
-![AdaGrad](../assets/21-opt-adagrad.svg)
+![AdaGrad](assets/21-opt-adagrad.svg)
 
 Accumulates all past grad² · sparse features · effective lr shrinks; can stall.
 
 #### AdaDelta
 
-![AdaDelta](../assets/21-opt-adadelta.svg)
+![AdaDelta](assets/21-opt-adadelta.svg)
 
 AdaGrad-like with less manual `lr` · less popular today.
 
 #### Nadam
 
-![Nadam](../assets/21-opt-nadam.svg)
+![Nadam](assets/21-opt-nadam.svg)
 
 Adam + Nesterov · try if Adam plateaus · usually try AdamW first.
 
 #### LBFGS
 
-![LBFGS](../assets/21-opt-lbfgs.svg)
+![LBFGS](assets/21-opt-lbfgs.svg)
 
 Second-order / quasi-Newton · small full-batch problems · memory-heavy.
 
 #### Lion
 
-![Lion](../assets/21-opt-lion.svg)
+![Lion](assets/21-opt-lion.svg)
 
 Sign-based updates · large-model experiments · newer.
 
 All side-by-side:
 
-![Optimizer trajectories](../assets/21-optimizer-graphs.svg)
+![Optimizer trajectories](assets/21-optimizer-graphs.svg)
 
 Rule of thumb for this repo-sized work:
 

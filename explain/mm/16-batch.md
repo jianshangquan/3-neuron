@@ -4,7 +4,7 @@
 
 ---
 
-![Batch](../assets/15-batch.svg)
+![Batch](assets/15-batch.svg)
 
 
 **Batch** ဆိုသည်မှာ forward → loss → backward → update **တစ်ကြိမ်** အတွက် အတူသုံးသော သင်ကြား ဥပမာ **အုပ်စုငယ်** ဖြစ်သည်။

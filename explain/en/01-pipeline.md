@@ -4,7 +4,7 @@
 
 ---
 
-![Full pipeline](../assets/01-pipeline.svg)
+![Full pipeline](assets/01-pipeline.svg)
 
 
 End-to-end flow from CSV → trained checkpoint → price prediction.

@@ -4,7 +4,7 @@
 
 ---
 
-![完整流程](../assets/01-pipeline.svg)
+![完整流程](assets/01-pipeline.svg)
 
 
 从 CSV → 训练好的 checkpoint → 房价预测的端到端流程。

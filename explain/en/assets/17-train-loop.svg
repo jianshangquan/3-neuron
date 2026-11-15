@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="280" viewBox="0 0 720 280" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="280" fill="#fafafa"/>
+  <text x="360" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Training loop</text>
+  <circle cx="360" cy="150" r="95" fill="none" stroke="#0f2744" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="290" y="70" width="140" height="36" rx="8" fill="#d9e8f5" stroke="#0f2744"/><text x="360" y="93" text-anchor="middle" font-size="12" fill="#0f2744">1 forward</text>
+  <rect x="400" y="120" width="140" height="36" rx="8" fill="#fde7c7" stroke="#0f2744"/><text x="470" y="143" text-anchor="middle" font-size="12" fill="#0f2744">2 MSE loss</text>
+  <rect x="370" y="180" width="140" height="36" rx="8" fill="#fce4ec" stroke="#0f2744"/><text x="440" y="203" text-anchor="middle" font-size="12" fill="#0f2744">3 backprop</text>
+  <rect x="210" y="140" width="140" height="36" rx="8" fill="#dcefe4" stroke="#0f2744"/><text x="280" y="163" text-anchor="middle" font-size="12" fill="#0f2744">4 Adam</text>
+  <text x="360" y="260" text-anchor="middle" font-size="12" fill="#345">repeat each epoch</text>
+</svg>

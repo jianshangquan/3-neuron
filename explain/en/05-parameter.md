@@ -4,7 +4,7 @@
 
 ---
 
-![Parameter](../assets/05-parameter.svg)
+![Parameter](assets/05-parameter.svg)
 
 
 A **parameter** is any number inside the model that training **learns** — mainly **weights** and **biases**.

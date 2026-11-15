@@ -4,7 +4,7 @@
 
 ---
 
-![Loss MSE](../assets/07-loss-mse.svg)
+![Loss MSE](assets/07-loss-mse.svg)
 
 
 **Loss function** က မော်ဒယ် ဘယ်လောက် မှားနေသလဲ ကို ဂဏန်းတစ်ခုဖြင့် တိုင်းသည်။  

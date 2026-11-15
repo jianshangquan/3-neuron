@@ -1,10 +1,10 @@
 # Mental picture
 
-[Index](README.md) · [Prev](18-training.md) · [မြန်မာမူ](../mm/19-mental-picture.md) · [中文版](../cn/19-mental-picture.md)
+[Index](README.md) · [Prev](18-training.md) · [Next](20-finetune.md) · [မြန်မာမူ](../mm/19-mental-picture.md) · [中文版](../cn/19-mental-picture.md)
 
 ---
 
-![Mental picture](../assets/18-mental-picture.svg)
+![Mental picture](assets/18-mental-picture.svg)
 
 
 ```text
@@ -25,4 +25,4 @@ Each of the three boxes is one neuron: weighted sum + bias + ReLU.
 
 ---
 
-[Index](README.md) · [Prev](18-training.md) · [မြန်မာမူ](../mm/19-mental-picture.md) · [中文版](../cn/19-mental-picture.md)
+[Index](README.md) · [Prev](18-training.md) · [Next](20-finetune.md) · [မြန်မာမူ](../mm/19-mental-picture.md) · [中文版](../cn/19-mental-picture.md)

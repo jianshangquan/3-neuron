@@ -4,7 +4,7 @@
 
 ---
 
-![反向传播](../assets/11-backprop.svg)
+![反向传播](assets/11-backprop.svg)
 
 
 **Backpropagation**（“backprop”）回答的问题是：

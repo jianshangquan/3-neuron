@@ -40,7 +40,7 @@ Defaults: `YEAR=2020`, `AREA=150`.
 
 ## Explain
 
-Topic-based guides (with SVG diagrams in `explain/assets/`):
+Topic-based guides (with SVG diagrams in `explain/{en,cn,mm}/assets/`):
 
 - English: [`explain/en/README.md`](explain/en/README.md)
 - မြန်မာ: [`explain/mm/README.md`](explain/mm/README.md)
@@ -60,7 +60,8 @@ jupyter notebook notebooks/3_neuron_house_prices.ipynb
 |------|-------------|
 | `src/model.py` | `ThreeNeuron` — 2 → 3 → 1 MLP |
 | `src/dataset.py` | Load CSV + normalize (train mean/std) |
-| `src/train.py` | Train loop, eval table, checkpoint |
+| `src/train.py` | Train loop, checkpoint |
+| `src/evaluate.py` | Held-out test MSE + prediction table |
 | `src/predict.py` | Load checkpoint and predict one price |
 | `src/logger.py` | Console + `train.log` logger |
 | `src/config.py` | Paths, epochs, LR, device |

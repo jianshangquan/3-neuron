@@ -4,7 +4,7 @@
 
 ---
 
-![Softmax](../assets/09-softmax.svg)
+![Softmax](assets/09-softmax.svg)
 
 
 **Softmax** turns raw scores (**logits**) into a **probability distribution** (each ≥ 0, all sum to 1).

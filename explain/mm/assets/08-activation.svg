@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="280" fill="#fafafa"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Activation functions</text>
+  <!-- ReLU sketch -->
+  <rect x="40" y="55" width="220" height="180" rx="10" fill="#fff" stroke="#0f2744"/>
+  <text x="150" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">ReLU</text>
+  <line x1="70" y1="200" x2="210" y2="200" stroke="#999"/>
+  <line x1="140" y1="100" x2="140" y2="220" stroke="#999"/>
+  <polyline points="80,200 140,200 200,120" fill="none" stroke="#2a5f8f" stroke-width="3"/>
+  <text x="150" y="240" text-anchor="middle" font-size="11" fill="#345">max(0,z) — this project</text>
+  <!-- Sigmoid -->
+  <rect x="280" y="55" width="220" height="180" rx="10" fill="#fff" stroke="#0f2744"/>
+  <text x="390" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Sigmoid</text>
+  <line x1="310" y1="200" x2="450" y2="200" stroke="#999"/>
+  <line x1="380" y1="100" x2="380" y2="220" stroke="#999"/>
+  <path d="M320 190 C350 190 360 120 390 120 C420 120 430 110 450 110" fill="none" stroke="#2f6b4f" stroke-width="3"/>
+  <text x="390" y="240" text-anchor="middle" font-size="11" fill="#345">(0,1) binary out</text>
+  <!-- Softmax -->
+  <rect x="520" y="55" width="220" height="180" rx="10" fill="#fff" stroke="#0f2744"/>
+  <text x="630" y="80" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">Softmax</text>
+  <rect x="555" y="110" width="40" height="80" fill="#d9e8f5" stroke="#0f2744"/><text x="575" y="205" text-anchor="middle" font-size="10" fill="#345">p1</text>
+  <rect x="610" y="130" width="40" height="60" fill="#dcefe4" stroke="#0f2744"/><text x="630" y="205" text-anchor="middle" font-size="10" fill="#345">p2</text>
+  <rect x="665" y="100" width="40" height="90" fill="#fde7c7" stroke="#0f2744"/><text x="685" y="205" text-anchor="middle" font-size="10" fill="#345">p3</text>
+  <text x="630" y="240" text-anchor="middle" font-size="11" fill="#345">probs sum to 1</text>
+</svg>

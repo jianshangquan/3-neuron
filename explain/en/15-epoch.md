@@ -4,7 +4,7 @@
 
 ---
 
-![Epoch](../assets/14-epoch.svg)
+![Epoch](assets/14-epoch.svg)
 
 
 An **epoch** is **one full pass** over the training data.

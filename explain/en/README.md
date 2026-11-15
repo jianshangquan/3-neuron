@@ -32,4 +32,6 @@ It is **not** a biological brain cell — it is a software imitation of the idea
 - [What is a step?](17-step.md)
 - [Training (how a neuron “learns”)](18-training.md)
 - [Mental picture](19-mental-picture.md)
+- [What is fine-tuning?](20-finetune.md)
+- [What is quantization?](21-quantization.md)
 

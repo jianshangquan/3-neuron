@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="320" viewBox="0 0 760 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="760" height="320" fill="#fafafa"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">ThreeNeuron: 2 → 3 → 1</text>
+  <circle cx="80" cy="110" r="22" fill="#d9e8f5" stroke="#0f2744"/><text x="80" y="115" text-anchor="middle" font-size="11" fill="#0f2744">year</text>
+  <circle cx="80" cy="210" r="22" fill="#d9e8f5" stroke="#0f2744"/><text x="80" y="215" text-anchor="middle" font-size="11" fill="#0f2744">area</text>
+  <circle cx="280" cy="80" r="26" fill="#fde7c7" stroke="#0f2744"/><text x="280" y="85" text-anchor="middle" font-size="12" fill="#0f2744">n1</text>
+  <circle cx="280" cy="160" r="26" fill="#fde7c7" stroke="#0f2744"/><text x="280" y="165" text-anchor="middle" font-size="12" fill="#0f2744">n2</text>
+  <circle cx="280" cy="240" r="26" fill="#fde7c7" stroke="#0f2744"/><text x="280" y="245" text-anchor="middle" font-size="12" fill="#0f2744">n3</text>
+  <rect x="360" y="140" width="80" height="40" rx="8" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="400" y="165" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">ReLU</text>
+  <circle cx="540" cy="160" r="30" fill="#ede4f5" stroke="#0f2744"/><text x="540" y="165" text-anchor="middle" font-size="12" fill="#0f2744">out</text>
+  <text x="640" y="165" font-size="14" font-weight="700" fill="#0f2744">price</text>
+  <path d="M102 110 L254 80" stroke="#0f2744" opacity="0.5"/><path d="M102 110 L254 160" stroke="#0f2744" opacity="0.5"/><path d="M102 110 L254 240" stroke="#0f2744" opacity="0.5"/>
+  <path d="M102 210 L254 80" stroke="#0f2744" opacity="0.5"/><path d="M102 210 L254 160" stroke="#0f2744" opacity="0.5"/><path d="M102 210 L254 240" stroke="#0f2744" opacity="0.5"/>
+  <path d="M306 80 L360 155" stroke="#0f2744"/><path d="M306 160 L360 160" stroke="#0f2744"/><path d="M306 240 L360 165" stroke="#0f2744"/>
+  <path d="M440 160 L510 160" stroke="#0f2744" stroke-width="2"/>
+  <path d="M570 160 L620 160" stroke="#0f2744" stroke-width="2"/>
+  <text x="380" y="300" text-anchor="middle" font-size="12" fill="#345">13 trainable parameters</text>
+</svg>

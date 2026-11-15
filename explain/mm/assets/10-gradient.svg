@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="260" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Gradient = slope of loss</text>
+  <line x1="80" y1="200" x2="520" y2="200" stroke="#0f2744" stroke-width="1.5"/>
+  <line x1="120" y1="60" x2="120" y2="220" stroke="#0f2744" stroke-width="1.5"/>
+  <text x="530" y="205" font-size="12" fill="#345">weight w</text>
+  <text x="90" y="55" font-size="12" fill="#345">loss</text>
+  <path d="M160 180 Q280 40 440 160" fill="none" stroke="#2a5f8f" stroke-width="3"/>
+  <circle cx="300" cy="95" r="7" fill="#b45309"/>
+  <line x1="250" y1="130" x2="360" y2="55" stroke="#b45309" stroke-width="2.5"/>
+  <text x="400" y="70" font-size="13" fill="#b45309">gradient (uphill)</text>
+  <path d="M300 110 L280 140" stroke="#2f6b4f" stroke-width="2.5" marker-end="url(#d)"/>
+  <text x="220" y="160" font-size="13" fill="#2f6b4f">Adam steps downhill</text>
+  <text x="360" y="245" text-anchor="middle" font-size="12" fill="#345">∂loss/∂w  →  stored in .grad after loss.backward()</text>
+</svg>

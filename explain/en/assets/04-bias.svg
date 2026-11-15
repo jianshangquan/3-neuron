@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="260" fill="#fafafa"/>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Bias = add after weighted sum</text>
+  <rect x="40" y="90" width="160" height="60" rx="10" fill="#d9e8f5" stroke="#0f2744"/>
+  <text x="120" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#0f2744">w·x  (weighted)</text>
+  <text x="230" y="125" font-size="24" fill="#0f2744">+</text>
+  <rect x="260" y="90" width="120" height="60" rx="10" fill="#fde7c7" stroke="#0f2744"/>
+  <text x="320" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">bias b</text>
+  <text x="410" y="125" font-size="24" fill="#0f2744">=</text>
+  <rect x="440" y="90" width="120" height="60" rx="10" fill="#dcefe4" stroke="#0f2744"/>
+  <text x="500" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#0f2744">z</text>
+  <!-- axis sketch -->
+  <line x1="80" y1="220" x2="280" y2="220" stroke="#0f2744" stroke-width="1.5"/>
+  <line x1="80" y1="220" x2="80" y2="170" stroke="#0f2744" stroke-width="1.5"/>
+  <line x1="90" y1="210" x2="260" y2="175" stroke="#2a5f8f" stroke-width="2"/>
+  <line x1="90" y1="200" x2="260" y2="165" stroke="#b45309" stroke-width="2"/>
+  <text x="180" y="245" text-anchor="middle" font-size="11" fill="#345">no bias through origin</text>
+  <text x="420" y="200" font-size="12" fill="#b45309">with bias → line shifts up/down</text>
+</svg>

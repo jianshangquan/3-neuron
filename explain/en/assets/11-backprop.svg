@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="720" height="300" fill="#fafafa"/>
+  <text x="360" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2744">Forward vs Backpropagation</text>
+  <rect x="40" y="55" width="300" height="200" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="190" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#2a5f8f">FORWARD</text>
+  <text x="190" y="120" text-anchor="middle" font-size="12" fill="#345">year, area</text>
+  <text x="190" y="145" text-anchor="middle" font-size="16" fill="#0f2744">↓</text>
+  <text x="190" y="170" text-anchor="middle" font-size="12" fill="#345">hidden → price</text>
+  <text x="190" y="195" text-anchor="middle" font-size="16" fill="#0f2744">↓</text>
+  <text x="190" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">loss</text>
+  <rect x="380" y="55" width="300" height="200" rx="12" fill="#fff" stroke="#0f2744"/>
+  <text x="530" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#b45309">BACKWARD</text>
+  <text x="530" y="120" text-anchor="middle" font-size="12" fill="#345">loss</text>
+  <text x="530" y="145" text-anchor="middle" font-size="16" fill="#0f2744">↑</text>
+  <text x="530" y="170" text-anchor="middle" font-size="12" fill="#345">output grads</text>
+  <text x="530" y="195" text-anchor="middle" font-size="16" fill="#0f2744">↑</text>
+  <text x="530" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2744">weight .grad</text>
+  <text x="360" y="285" text-anchor="middle" font-size="12" fill="#345">backprop computes gradients · does not update weights</text>
+</svg>
