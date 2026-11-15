@@ -1,3 +1,5 @@
+"""CLI entry: `train` or `predict --year … --area …`."""
+
 import argparse
 
 from predict import predict
