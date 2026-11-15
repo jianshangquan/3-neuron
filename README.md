@@ -38,6 +38,14 @@ make predict YEAR=2018 AREA=200
 
 Defaults: `YEAR=2020`, `AREA=150`.
 
+## Clean
+
+```bash
+make clean
+```
+
+Removes `output/` (checkpoint + logs), `__pycache__`, and `.DS_Store`. Does not touch `dataset/` or source.
+
 ## Explain
 
 Topic-based guides (with SVG diagrams in `explain/{en,cn,mm}/assets/`):
